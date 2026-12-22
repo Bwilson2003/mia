@@ -1,0 +1,1827 @@
+[
+ {
+  "day": 1,
+  "theme": "Connection",
+  "challenge": "Send a friend a message telling them one thing you love about them."
+ },
+ {
+  "day": 2,
+  "theme": "Body",
+  "challenge": "Drink a full glass of water before your coffee."
+ },
+ {
+  "day": 3,
+  "theme": "Calm",
+  "challenge": "Take one minute of silence before you look at your phone."
+ },
+ {
+  "day": 4,
+  "theme": "Home and self-care",
+  "challenge": "Make your bed as soon as you get up."
+ },
+ {
+  "day": 5,
+  "theme": "Play and creativity",
+  "challenge": "Write a six-word story about your day."
+ },
+ {
+  "day": 6,
+  "theme": "Connection",
+  "challenge": "Give a stranger a sincere compliment."
+ },
+ {
+  "day": 7,
+  "theme": "Body",
+  "challenge": "Take a 10-minute walk outside."
+ },
+ {
+  "day": 8,
+  "theme": "Calm",
+  "challenge": "Notice five things you can see, four you can hear and three you can touch."
+ },
+ {
+  "day": 9,
+  "theme": "Home and self-care",
+  "challenge": "Clear one small surface in your home."
+ },
+ {
+  "day": 10,
+  "theme": "Play and creativity",
+  "challenge": "Take a photo of something ordinary from an interesting angle."
+ },
+ {
+  "day": 11,
+  "theme": "Connection",
+  "challenge": "Call someone instead of texting them."
+ },
+ {
+  "day": 12,
+  "theme": "Body",
+  "challenge": "Stretch for five minutes when you get up."
+ },
+ {
+  "day": 13,
+  "theme": "Calm",
+  "challenge": "Drink your morning drink without doing anything else."
+ },
+ {
+  "day": 14,
+  "theme": "Home and self-care",
+  "challenge": "Put fresh flowers or a plant somewhere you'll see them."
+ },
+ {
+  "day": 15,
+  "theme": "Play and creativity",
+  "challenge": "Doodle something you can see right now."
+ },
+ {
+  "day": 16,
+  "theme": "Connection",
+  "challenge": "Write a thank-you note to someone who helped you recently."
+ },
+ {
+  "day": 17,
+  "theme": "Body",
+  "challenge": "Go to bed 30 minutes earlier tonight."
+ },
+ {
+  "day": 18,
+  "theme": "Calm",
+  "challenge": "Write down three things you're grateful for tonight."
+ },
+ {
+  "day": 19,
+  "theme": "Home and self-care",
+  "challenge": "Tidy for 10 minutes with music on."
+ },
+ {
+  "day": 20,
+  "theme": "Play and creativity",
+  "challenge": "Make up a silly song about your morning."
+ },
+ {
+  "day": 21,
+  "theme": "Connection",
+  "challenge": "Ask someone how they're really doing, and listen to the whole answer."
+ },
+ {
+  "day": 22,
+  "theme": "Body",
+  "challenge": "Eat one meal slowly, without your phone."
+ },
+ {
+  "day": 23,
+  "theme": "Calm",
+  "challenge": "Take three slow breaths before you start each task."
+ },
+ {
+  "day": 24,
+  "theme": "Home and self-care",
+  "challenge": "Declutter one drawer."
+ },
+ {
+  "day": 25,
+  "theme": "Play and creativity",
+  "challenge": "Learn one new word and use it today."
+ },
+ {
+  "day": 26,
+  "theme": "Connection",
+  "challenge": "Share a favorite song with someone you love."
+ },
+ {
+  "day": 27,
+  "theme": "Body",
+  "challenge": "Dance to one song in your kitchen."
+ },
+ {
+  "day": 28,
+  "theme": "Calm",
+  "challenge": "Do one thing today at half speed."
+ },
+ {
+  "day": 29,
+  "theme": "Home and self-care",
+  "challenge": "Open the windows and let fresh air in."
+ },
+ {
+  "day": 30,
+  "theme": "Play and creativity",
+  "challenge": "Write a haiku about the weather."
+ },
+ {
+  "day": 31,
+  "theme": "Connection",
+  "challenge": "Hold the door or let someone go ahead of you in line."
+ },
+ {
+  "day": 32,
+  "theme": "Body",
+  "challenge": "Take the stairs whenever you can today."
+ },
+ {
+  "day": 33,
+  "theme": "Calm",
+  "challenge": "Write down one worry, then what you can actually control about it."
+ },
+ {
+  "day": 34,
+  "theme": "Home and self-care",
+  "challenge": "Light a candle or use a scent you love."
+ },
+ {
+  "day": 35,
+  "theme": "Play and creativity",
+  "challenge": "Try a new café, shop or street."
+ },
+ {
+  "day": 36,
+  "theme": "Connection",
+  "challenge": "Text a family member a memory you share."
+ },
+ {
+  "day": 37,
+  "theme": "Body",
+  "challenge": "Step outside and feel the air on your face for two minutes."
+ },
+ {
+  "day": 38,
+  "theme": "Calm",
+  "challenge": "Sit outside for five minutes and just listen."
+ },
+ {
+  "day": 39,
+  "theme": "Home and self-care",
+  "challenge": "Delete 20 old screenshots."
+ },
+ {
+  "day": 40,
+  "theme": "Play and creativity",
+  "challenge": "Listen to a genre of music you usually skip."
+ },
+ {
+  "day": 41,
+  "theme": "Connection",
+  "challenge": "Leave a kind review for a small business you love."
+ },
+ {
+  "day": 42,
+  "theme": "Body",
+  "challenge": "Eat a piece of fruit you really enjoy."
+ },
+ {
+  "day": 43,
+  "theme": "Calm",
+  "challenge": "Do one thing at a time all morning."
+ },
+ {
+  "day": 44,
+  "theme": "Home and self-care",
+  "challenge": "Unsubscribe from five emails you never read."
+ },
+ {
+  "day": 45,
+  "theme": "Play and creativity",
+  "challenge": "Draw your dream house in five minutes."
+ },
+ {
+  "day": 46,
+  "theme": "Connection",
+  "challenge": "Make plans with a friend you haven't seen in a while."
+ },
+ {
+  "day": 47,
+  "theme": "Body",
+  "challenge": "Unclench your jaw and drop your shoulders every time you check the time."
+ },
+ {
+  "day": 48,
+  "theme": "Calm",
+  "challenge": "Notice one beautiful thing and pause for it."
+ },
+ {
+  "day": 49,
+  "theme": "Home and self-care",
+  "challenge": "Do one chore you've been avoiding."
+ },
+ {
+  "day": 50,
+  "theme": "Play and creativity",
+  "challenge": "List 10 things that make you laugh."
+ },
+ {
+  "day": 51,
+  "theme": "Connection",
+  "challenge": "Thank someone whose work usually goes unnoticed."
+ },
+ {
+  "day": 52,
+  "theme": "Body",
+  "challenge": "Walk somewhere you'd usually drive."
+ },
+ {
+  "day": 53,
+  "theme": "Calm",
+  "challenge": "Turn off notifications for an afternoon."
+ },
+ {
+  "day": 54,
+  "theme": "Home and self-care",
+  "challenge": "Put fresh sheets on your bed and enjoy them tonight."
+ },
+ {
+  "day": 55,
+  "theme": "Play and creativity",
+  "challenge": "Learn a fun fact and share it with someone."
+ },
+ {
+  "day": 56,
+  "theme": "Connection",
+  "challenge": "Send an old photo to someone who's in it."
+ },
+ {
+  "day": 57,
+  "theme": "Body",
+  "challenge": "Try a new vegetable or recipe."
+ },
+ {
+  "day": 58,
+  "theme": "Calm",
+  "challenge": "Do a five-minute guided meditation."
+ },
+ {
+  "day": 59,
+  "theme": "Home and self-care",
+  "challenge": "Lay out tomorrow's outfit tonight."
+ },
+ {
+  "day": 60,
+  "theme": "Play and creativity",
+  "challenge": "Learn a dance from a tutorial video."
+ },
+ {
+  "day": 61,
+  "theme": "Connection",
+  "challenge": "Tell someone you're proud of them."
+ },
+ {
+  "day": 62,
+  "theme": "Body",
+  "challenge": "Take 10 slow, deep breaths before you get out of bed tomorrow."
+ },
+ {
+  "day": 63,
+  "theme": "Calm",
+  "challenge": "Name your feelings three times today, without judging them."
+ },
+ {
+  "day": 64,
+  "theme": "Home and self-care",
+  "challenge": "Make a cozy corner with a blanket and a book."
+ },
+ {
+  "day": 65,
+  "theme": "Play and creativity",
+  "challenge": "Make something tasty from whatever is in your fridge."
+ },
+ {
+  "day": 66,
+  "theme": "Connection",
+  "challenge": "Give one conversation your full attention, phone away."
+ },
+ {
+  "day": 67,
+  "theme": "Body",
+  "challenge": "Stand up and stretch every hour while you work."
+ },
+ {
+  "day": 68,
+  "theme": "Calm",
+  "challenge": "Eat the first three bites of each meal mindfully."
+ },
+ {
+  "day": 69,
+  "theme": "Home and self-care",
+  "challenge": "Tidy up your phone's home screen."
+ },
+ {
+  "day": 70,
+  "theme": "Play and creativity",
+  "challenge": "Write a tiny poem for someone you love."
+ },
+ {
+  "day": 71,
+  "theme": "Connection",
+  "challenge": "Ask a friend for a recommendation and actually try it."
+ },
+ {
+  "day": 72,
+  "theme": "Body",
+  "challenge": "Keep the first hour of your day screen-free."
+ },
+ {
+  "day": 73,
+  "theme": "Calm",
+  "challenge": "Write a short list of things that went well today."
+ },
+ {
+  "day": 74,
+  "theme": "Home and self-care",
+  "challenge": "Water your plants, or bring a new one home."
+ },
+ {
+  "day": 75,
+  "theme": "Play and creativity",
+  "challenge": "Watch the sunset and describe it in one sentence."
+ },
+ {
+  "day": 76,
+  "theme": "Connection",
+  "challenge": "Write down three things you admire about someone close to you."
+ },
+ {
+  "day": 77,
+  "theme": "Body",
+  "challenge": "Take a long, warm shower or bath and let it be slow."
+ },
+ {
+  "day": 78,
+  "theme": "Calm",
+  "challenge": "Watch the clouds or the rain for a few minutes."
+ },
+ {
+  "day": 79,
+  "theme": "Home and self-care",
+  "challenge": "Clean out your bag or wallet."
+ },
+ {
+  "day": 80,
+  "theme": "Play and creativity",
+  "challenge": "Color, paint or sketch for 15 minutes."
+ },
+ {
+  "day": 81,
+  "theme": "Connection",
+  "challenge": "Say a warm thank-you to the first person who helps you today."
+ },
+ {
+  "day": 82,
+  "theme": "Body",
+  "challenge": "Go for a walk with no headphones."
+ },
+ {
+  "day": 83,
+  "theme": "Calm",
+  "challenge": "Before bed, name one thing you're proud of from today."
+ },
+ {
+  "day": 84,
+  "theme": "Home and self-care",
+  "challenge": "Cook enough tonight for tomorrow's lunch."
+ },
+ {
+  "day": 85,
+  "theme": "Play and creativity",
+  "challenge": "Try a new hobby for 10 minutes."
+ },
+ {
+  "day": 86,
+  "theme": "Connection",
+  "challenge": "Send a voice note instead of a text."
+ },
+ {
+  "day": 87,
+  "theme": "Body",
+  "challenge": "Follow a 10-minute yoga video."
+ },
+ {
+  "day": 88,
+  "theme": "Calm",
+  "challenge": "Say no to one thing that doesn't fit."
+ },
+ {
+  "day": 89,
+  "theme": "Home and self-care",
+  "challenge": "Set up your morning before bed: mug out, keys ready."
+ },
+ {
+  "day": 90,
+  "theme": "Play and creativity",
+  "challenge": "Learn to say \"good morning\" in a new language."
+ },
+ {
+  "day": 91,
+  "theme": "Connection",
+  "challenge": "Leave a sticky note with a kind message for someone to find."
+ },
+ {
+  "day": 92,
+  "theme": "Body",
+  "challenge": "Make yourself a proper breakfast."
+ },
+ {
+  "day": 93,
+  "theme": "Calm",
+  "challenge": "Journal for five extra minutes tonight."
+ },
+ {
+  "day": 94,
+  "theme": "Home and self-care",
+  "challenge": "Wear your favorite outfit for no reason."
+ },
+ {
+  "day": 95,
+  "theme": "Play and creativity",
+  "challenge": "Make a collage from old magazines or photos."
+ },
+ {
+  "day": 96,
+  "theme": "Connection",
+  "challenge": "Learn one new thing about a coworker or classmate."
+ },
+ {
+  "day": 97,
+  "theme": "Body",
+  "challenge": "Drink eight glasses of water today."
+ },
+ {
+  "day": 98,
+  "theme": "Calm",
+  "challenge": "Take a mindful walk and notice each step."
+ },
+ {
+  "day": 99,
+  "theme": "Home and self-care",
+  "challenge": "Rearrange one small thing in a room to make it feel fresh."
+ },
+ {
+  "day": 100,
+  "theme": "Play and creativity",
+  "challenge": "Play a game you loved as a kid."
+ },
+ {
+  "day": 101,
+  "theme": "Connection",
+  "challenge": "Check in on a friend who's been quiet lately."
+ },
+ {
+  "day": 102,
+  "theme": "Body",
+  "challenge": "Take a walk after dinner."
+ },
+ {
+  "day": 103,
+  "theme": "Calm",
+  "challenge": "Write yourself a kind note and put it where you'll see it."
+ },
+ {
+  "day": 104,
+  "theme": "Home and self-care",
+  "challenge": "Clean out the fridge."
+ },
+ {
+  "day": 105,
+  "theme": "Play and creativity",
+  "challenge": "Write down a dream from last night, or invent one."
+ },
+ {
+  "day": 106,
+  "theme": "Connection",
+  "challenge": "Buy or make a small treat for someone, just because."
+ },
+ {
+  "day": 107,
+  "theme": "Body",
+  "challenge": "Put your phone in another room an hour before sleep."
+ },
+ {
+  "day": 108,
+  "theme": "Calm",
+  "challenge": "Unfollow one account that doesn't make you feel good."
+ },
+ {
+  "day": 109,
+  "theme": "Home and self-care",
+  "challenge": "Paint your nails or give yourself a little pampering."
+ },
+ {
+  "day": 110,
+  "theme": "Play and creativity",
+  "challenge": "Give today a name, like \"Tuesday of Tiny Victories.\""
+ },
+ {
+  "day": 111,
+  "theme": "Connection",
+  "challenge": "Thank a family member for something you've never thanked them for."
+ },
+ {
+  "day": 112,
+  "theme": "Body",
+  "challenge": "Spend 15 minutes in nature, even on a park bench."
+ },
+ {
+  "day": 113,
+  "theme": "Calm",
+  "challenge": "Spend 10 minutes with no input: no music, no screens, no podcasts."
+ },
+ {
+  "day": 114,
+  "theme": "Home and self-care",
+  "challenge": "Write a to-do list with only three things on it."
+ },
+ {
+  "day": 115,
+  "theme": "Play and creativity",
+  "challenge": "Build a pillow fort or a cozy den."
+ },
+ {
+  "day": 116,
+  "theme": "Connection",
+  "challenge": "Reply to a message you've been putting off."
+ },
+ {
+  "day": 117,
+  "theme": "Body",
+  "challenge": "Do one thing that gets your heart rate up."
+ },
+ {
+  "day": 118,
+  "theme": "Calm",
+  "challenge": "Notice your breath every time you wash your hands."
+ },
+ {
+  "day": 119,
+  "theme": "Home and self-care",
+  "challenge": "Pay one bill or finish one small admin task."
+ },
+ {
+  "day": 120,
+  "theme": "Play and creativity",
+  "challenge": "Take five photos that each show a different color."
+ },
+ {
+  "day": 121,
+  "theme": "Connection",
+  "challenge": "Send a friend something that made you laugh."
+ },
+ {
+  "day": 122,
+  "theme": "Body",
+  "challenge": "Go barefoot on grass or sand if you can."
+ },
+ {
+  "day": 123,
+  "theme": "Calm",
+  "challenge": "Write an intention for the day and reread it at lunch."
+ },
+ {
+  "day": 124,
+  "theme": "Home and self-care",
+  "challenge": "Put on music while you get ready."
+ },
+ {
+  "day": 125,
+  "theme": "Play and creativity",
+  "challenge": "Write a funny review of your morning routine."
+ },
+ {
+  "day": 126,
+  "theme": "Connection",
+  "challenge": "Ask an older relative a question about their life."
+ },
+ {
+  "day": 127,
+  "theme": "Body",
+  "challenge": "Eat lunch away from your desk."
+ },
+ {
+  "day": 128,
+  "theme": "Calm",
+  "challenge": "Light a candle and just watch it for a minute."
+ },
+ {
+  "day": 129,
+  "theme": "Home and self-care",
+  "challenge": "Hang or frame a photo you love."
+ },
+ {
+  "day": 130,
+  "theme": "Play and creativity",
+  "challenge": "Try a new tea, snack or fruit."
+ },
+ {
+  "day": 131,
+  "theme": "Connection",
+  "challenge": "Compliment someone's character, not their looks."
+ },
+ {
+  "day": 132,
+  "theme": "Body",
+  "challenge": "Try a body scan: notice each part of your body from toes to head."
+ },
+ {
+  "day": 133,
+  "theme": "Calm",
+  "challenge": "Swap one critical thought about yourself for a kind one."
+ },
+ {
+  "day": 134,
+  "theme": "Home and self-care",
+  "challenge": "Spend 10 minutes clearing your inbox."
+ },
+ {
+  "day": 135,
+  "theme": "Play and creativity",
+  "challenge": "Make a themed playlist, like \"songs for a rainy road trip.\""
+ },
+ {
+  "day": 136,
+  "theme": "Connection",
+  "challenge": "Quietly forgive someone for a small thing."
+ },
+ {
+  "day": 137,
+  "theme": "Body",
+  "challenge": "Give yourself a hand or foot massage."
+ },
+ {
+  "day": 138,
+  "theme": "Calm",
+  "challenge": "Put your phone in a drawer during one meal."
+ },
+ {
+  "day": 139,
+  "theme": "Home and self-care",
+  "challenge": "Give away one piece of clothing you don't wear."
+ },
+ {
+  "day": 140,
+  "theme": "Play and creativity",
+  "challenge": "Learn a card trick or a simple magic trick."
+ },
+ {
+  "day": 141,
+  "theme": "Connection",
+  "challenge": "Introduce two people who would get along."
+ },
+ {
+  "day": 142,
+  "theme": "Body",
+  "challenge": "Wear your comfiest clothes on purpose."
+ },
+ {
+  "day": 143,
+  "theme": "Calm",
+  "challenge": "Notice three sounds you usually tune out."
+ },
+ {
+  "day": 144,
+  "theme": "Home and self-care",
+  "challenge": "Make a new playlist for your mornings."
+ },
+ {
+  "day": 145,
+  "theme": "Play and creativity",
+  "challenge": "Write a letter to your 10-year-old self."
+ },
+ {
+  "day": 146,
+  "theme": "Connection",
+  "challenge": "Write down a happy memory with a friend and send it to them."
+ },
+ {
+  "day": 147,
+  "theme": "Body",
+  "challenge": "Pack yourself a nourishing snack."
+ },
+ {
+  "day": 148,
+  "theme": "Calm",
+  "challenge": "Take a slow breath before replying to any message."
+ },
+ {
+  "day": 149,
+  "theme": "Home and self-care",
+  "challenge": "Leave a nice note on your bathroom mirror."
+ },
+ {
+  "day": 150,
+  "theme": "Play and creativity",
+  "challenge": "Find a cloud shape and name it."
+ },
+ {
+  "day": 151,
+  "theme": "Connection",
+  "challenge": "Cheer someone on for something they're working on."
+ },
+ {
+  "day": 152,
+  "theme": "Body",
+  "challenge": "Gently stretch your neck side to side three times."
+ },
+ {
+  "day": 153,
+  "theme": "Calm",
+  "challenge": "Write a letter to yourself from a year in the future."
+ },
+ {
+  "day": 154,
+  "theme": "Home and self-care",
+  "challenge": "Spend 15 minutes on a hobby you love."
+ },
+ {
+  "day": 155,
+  "theme": "Play and creativity",
+  "challenge": "Arrange your books by color."
+ },
+ {
+  "day": 156,
+  "theme": "Connection",
+  "challenge": "Offer help to someone before they ask."
+ },
+ {
+  "day": 157,
+  "theme": "Body",
+  "challenge": "Make a smoothie or something colorful."
+ },
+ {
+  "day": 158,
+  "theme": "Calm",
+  "challenge": "Pause before saying yes to anything today."
+ },
+ {
+  "day": 159,
+  "theme": "Home and self-care",
+  "challenge": "Take yourself on a small solo date."
+ },
+ {
+  "day": 160,
+  "theme": "Play and creativity",
+  "challenge": "Sing loudly in the car or the shower."
+ },
+ {
+  "day": 161,
+  "theme": "Connection",
+  "challenge": "Send a \"thinking of you\" text to three people."
+ },
+ {
+  "day": 162,
+  "theme": "Body",
+  "challenge": "Get outside before noon."
+ },
+ {
+  "day": 163,
+  "theme": "Calm",
+  "challenge": "Doodle for five minutes without trying to make it good."
+ },
+ {
+  "day": 164,
+  "theme": "Home and self-care",
+  "challenge": "Bake something just because."
+ },
+ {
+  "day": 165,
+  "theme": "Play and creativity",
+  "challenge": "Write the first line of a story."
+ },
+ {
+  "day": 166,
+  "theme": "Connection",
+  "challenge": "Ask someone about something they love, and let them talk."
+ },
+ {
+  "day": 167,
+  "theme": "Body",
+  "challenge": "Leave the curtains slightly open tonight so you wake with the light."
+ },
+ {
+  "day": 168,
+  "theme": "Calm",
+  "challenge": "Pick a cue, like opening a door, and take a breath each time."
+ },
+ {
+  "day": 169,
+  "theme": "Home and self-care",
+  "challenge": "Wear something that makes you feel confident."
+ },
+ {
+  "day": 170,
+  "theme": "Play and creativity",
+  "challenge": "Try a new hairstyle."
+ },
+ {
+  "day": 171,
+  "theme": "Connection",
+  "challenge": "Plan a small get-together, even just a coffee."
+ },
+ {
+  "day": 172,
+  "theme": "Body",
+  "challenge": "Do five minutes of something that makes you sweat."
+ },
+ {
+  "day": 173,
+  "theme": "Calm",
+  "challenge": "Spend five minutes with old photos that make you happy."
+ },
+ {
+  "day": 174,
+  "theme": "Home and self-care",
+  "challenge": "Treat yourself to your favorite coffee or tea."
+ },
+ {
+  "day": 175,
+  "theme": "Play and creativity",
+  "challenge": "List 10 dream adventures."
+ },
+ {
+  "day": 176,
+  "theme": "Connection",
+  "challenge": "Share something you learned today with someone."
+ },
+ {
+  "day": 177,
+  "theme": "Body",
+  "challenge": "Have a caffeine-free afternoon."
+ },
+ {
+  "day": 178,
+  "theme": "Calm",
+  "challenge": "Write down one thing you'd like to let go of, then tear it up."
+ },
+ {
+  "day": 179,
+  "theme": "Home and self-care",
+  "challenge": "Tidy your nightstand so bedtime feels calm."
+ },
+ {
+  "day": 180,
+  "theme": "Play and creativity",
+  "challenge": "Watch a short documentary about something random."
+ },
+ {
+  "day": 181,
+  "theme": "Connection",
+  "challenge": "Tell Brandon one thing you appreciate today."
+ },
+ {
+  "day": 182,
+  "theme": "Body",
+  "challenge": "Walk a new route."
+ },
+ {
+  "day": 183,
+  "theme": "Calm",
+  "challenge": "Notice what you're feeling when you first wake up."
+ },
+ {
+  "day": 184,
+  "theme": "Home and self-care",
+  "challenge": "Do a five-minute kitchen reset before bed."
+ },
+ {
+  "day": 185,
+  "theme": "Play and creativity",
+  "challenge": "Write a note to open one year from today."
+ },
+ {
+  "day": 186,
+  "theme": "Connection",
+  "challenge": "Smile at everyone you make eye contact with today."
+ },
+ {
+  "day": 187,
+  "theme": "Body",
+  "challenge": "Notice when you're hungry and when you're full."
+ },
+ {
+  "day": 188,
+  "theme": "Calm",
+  "challenge": "Read a poem slowly, twice."
+ },
+ {
+  "day": 189,
+  "theme": "Home and self-care",
+  "challenge": "List the things that make you happy and keep it somewhere visible."
+ },
+ {
+  "day": 190,
+  "theme": "Play and creativity",
+  "challenge": "Invent a new recipe or drink."
+ },
+ {
+  "day": 191,
+  "theme": "Connection",
+  "challenge": "Give something you don't use to someone who will."
+ },
+ {
+  "day": 192,
+  "theme": "Body",
+  "challenge": "Sit up tall and take three big breaths."
+ },
+ {
+  "day": 193,
+  "theme": "Calm",
+  "challenge": "Hold a warm mug in both hands and just feel the warmth."
+ },
+ {
+  "day": 194,
+  "theme": "Home and self-care",
+  "challenge": "Plan one thing to look forward to this week."
+ },
+ {
+  "day": 195,
+  "theme": "Play and creativity",
+  "challenge": "Write out a quote you love and put it somewhere visible."
+ },
+ {
+  "day": 196,
+  "theme": "Connection",
+  "challenge": "Leave a kind comment on someone's post."
+ },
+ {
+  "day": 197,
+  "theme": "Body",
+  "challenge": "Do a gentle stretch before bed."
+ },
+ {
+  "day": 198,
+  "theme": "Calm",
+  "challenge": "Leave 10 minutes of buffer between plans today."
+ },
+ {
+  "day": 199,
+  "theme": "Home and self-care",
+  "challenge": "Read a chapter of a book."
+ },
+ {
+  "day": 200,
+  "theme": "Play and creativity",
+  "challenge": "Plan an imaginary trip with a full itinerary."
+ },
+ {
+  "day": 201,
+  "theme": "Connection",
+  "challenge": "Use someone's name warmly in conversation today."
+ },
+ {
+  "day": 202,
+  "theme": "Body",
+  "challenge": "Cook a meal from scratch."
+ },
+ {
+  "day": 203,
+  "theme": "Calm",
+  "challenge": "Make a \"done\" list instead of a to-do list."
+ },
+ {
+  "day": 204,
+  "theme": "Home and self-care",
+  "challenge": "Try a new recipe for dinner."
+ },
+ {
+  "day": 205,
+  "theme": "Play and creativity",
+  "challenge": "Learn the words to a new song."
+ },
+ {
+  "day": 206,
+  "theme": "Connection",
+  "challenge": "Say yes to an invitation you'd usually skip, if it feels right."
+ },
+ {
+  "day": 207,
+  "theme": "Body",
+  "challenge": "Spend 10 minutes doing absolutely nothing."
+ },
+ {
+  "day": 208,
+  "theme": "Calm",
+  "challenge": "Notice when you're rushing, and slow down on purpose."
+ },
+ {
+  "day": 209,
+  "theme": "Home and self-care",
+  "challenge": "Organize one shelf."
+ },
+ {
+  "day": 210,
+  "theme": "Play and creativity",
+  "challenge": "Take a photo walk and capture five things that make you smile."
+ },
+ {
+  "day": 211,
+  "theme": "Connection",
+  "challenge": "Tell someone the story of when you first met them."
+ },
+ {
+  "day": 212,
+  "theme": "Body",
+  "challenge": "Go to sleep without scrolling."
+ },
+ {
+  "day": 213,
+  "theme": "Calm",
+  "challenge": "Listen to a whole album with your eyes closed."
+ },
+ {
+  "day": 214,
+  "theme": "Home and self-care",
+  "challenge": "Back up your photos."
+ },
+ {
+  "day": 215,
+  "theme": "Play and creativity",
+  "challenge": "Make a paper airplane and see how far it flies."
+ },
+ {
+  "day": 216,
+  "theme": "Connection",
+  "challenge": "Return something you've borrowed, with a thank-you."
+ },
+ {
+  "day": 217,
+  "theme": "Body",
+  "challenge": "Take a short nap if you can."
+ },
+ {
+  "day": 218,
+  "theme": "Calm",
+  "challenge": "Smile at yourself in the mirror, even if it feels silly."
+ },
+ {
+  "day": 219,
+  "theme": "Home and self-care",
+  "challenge": "Mend or fix something small."
+ },
+ {
+  "day": 220,
+  "theme": "Play and creativity",
+  "challenge": "Try writing with your other hand."
+ },
+ {
+  "day": 221,
+  "theme": "Connection",
+  "challenge": "Make someone a cup of tea or coffee."
+ },
+ {
+  "day": 222,
+  "theme": "Body",
+  "challenge": "Walk while you take a phone call."
+ },
+ {
+  "day": 223,
+  "theme": "Calm",
+  "challenge": "Write down what you need today, and give yourself one piece of it."
+ },
+ {
+  "day": 224,
+  "theme": "Home and self-care",
+  "challenge": "Drink something warm by a window."
+ },
+ {
+  "day": 225,
+  "theme": "Play and creativity",
+  "challenge": "Write a list of your favorite things right now."
+ },
+ {
+  "day": 226,
+  "theme": "Connection",
+  "challenge": "Ask for help with something, and let yourself receive it."
+ },
+ {
+  "day": 227,
+  "theme": "Body",
+  "challenge": "Keep a full water bottle with you all day."
+ },
+ {
+  "day": 228,
+  "theme": "Calm",
+  "challenge": "Look at the moon or the stars for a few minutes tonight."
+ },
+ {
+  "day": 229,
+  "theme": "Home and self-care",
+  "challenge": "Write down three small wins from this week."
+ },
+ {
+  "day": 230,
+  "theme": "Play and creativity",
+  "challenge": "Put together an outfit you've never tried before."
+ },
+ {
+  "day": 231,
+  "theme": "Connection",
+  "challenge": "Send a postcard or a real letter."
+ },
+ {
+  "day": 232,
+  "theme": "Body",
+  "challenge": "Try a new kind of movement: skipping, swimming or a class."
+ },
+ {
+  "day": 233,
+  "theme": "Calm",
+  "challenge": "Handwrite something you'd usually type."
+ },
+ {
+  "day": 234,
+  "theme": "Home and self-care",
+  "challenge": "Book that appointment you've been putting off."
+ },
+ {
+  "day": 235,
+  "theme": "Play and creativity",
+  "challenge": "Look up the history of something you use every day."
+ },
+ {
+  "day": 236,
+  "theme": "Connection",
+  "challenge": "Look up an old friend and say hello."
+ },
+ {
+  "day": 237,
+  "theme": "Body",
+  "challenge": "Have one meal that's mostly plants."
+ },
+ {
+  "day": 238,
+  "theme": "Calm",
+  "challenge": "Choose a word for the day and keep coming back to it."
+ },
+ {
+  "day": 239,
+  "theme": "Home and self-care",
+  "challenge": "Spend some time on a puzzle or game."
+ },
+ {
+  "day": 240,
+  "theme": "Play and creativity",
+  "challenge": "Do a crossword, sudoku or word puzzle."
+ },
+ {
+  "day": 241,
+  "theme": "Connection",
+  "challenge": "Write a list of the people who make your life good."
+ },
+ {
+  "day": 242,
+  "theme": "Body",
+  "challenge": "Breathe in for 4, hold for 4, out for 4, hold for 4. Do it five times."
+ },
+ {
+  "day": 243,
+  "theme": "Calm",
+  "challenge": "Do a five-minute brain dump of everything on your mind."
+ },
+ {
+  "day": 244,
+  "theme": "Home and self-care",
+  "challenge": "Have a no-spend day."
+ },
+ {
+  "day": 245,
+  "theme": "Play and creativity",
+  "challenge": "Make a bracelet or something small with your hands."
+ },
+ {
+  "day": 246,
+  "theme": "Connection",
+  "challenge": "Notice something kind someone did, and tell them you noticed."
+ },
+ {
+  "day": 247,
+  "theme": "Body",
+  "challenge": "Go on a sunrise or sunset walk."
+ },
+ {
+  "day": 248,
+  "theme": "Calm",
+  "challenge": "Watch your thoughts pass like clouds for two minutes."
+ },
+ {
+  "day": 249,
+  "theme": "Home and self-care",
+  "challenge": "Put on a face mask and watch a favorite show."
+ },
+ {
+  "day": 250,
+  "theme": "Play and creativity",
+  "challenge": "Read a short story."
+ },
+ {
+  "day": 251,
+  "theme": "Connection",
+  "challenge": "Celebrate someone else's win out loud."
+ },
+ {
+  "day": 252,
+  "theme": "Body",
+  "challenge": "Treat yourself to a face mask or skincare moment."
+ },
+ {
+  "day": 253,
+  "theme": "Calm",
+  "challenge": "Take a walk and notice every smell along the way."
+ },
+ {
+  "day": 254,
+  "theme": "Home and self-care",
+  "challenge": "Make a page of pictures and words you love."
+ },
+ {
+  "day": 255,
+  "theme": "Play and creativity",
+  "challenge": "Write a thank-you note to a place you love."
+ },
+ {
+  "day": 256,
+  "theme": "Connection",
+  "challenge": "Listen without giving advice in one conversation."
+ },
+ {
+  "day": 257,
+  "theme": "Body",
+  "challenge": "Wake up without hitting snooze."
+ },
+ {
+  "day": 258,
+  "theme": "Calm",
+  "challenge": "Put on calming music while you get ready."
+ },
+ {
+  "day": 259,
+  "theme": "Home and self-care",
+  "challenge": "Take a photo of something beautiful today."
+ },
+ {
+  "day": 260,
+  "theme": "Play and creativity",
+  "challenge": "Start a new little weekend tradition."
+ },
+ {
+  "day": 261,
+  "theme": "Connection",
+  "challenge": "Leave a generous tip or a kind note for someone serving you."
+ },
+ {
+  "day": 262,
+  "theme": "Body",
+  "challenge": "Do something with your hands: knead dough, garden or build."
+ },
+ {
+  "day": 263,
+  "theme": "Calm",
+  "challenge": "Try one minute of box breathing during a stressful moment."
+ },
+ {
+  "day": 264,
+  "theme": "Home and self-care",
+  "challenge": "Clean your shoes or your bag."
+ },
+ {
+  "day": 265,
+  "theme": "Play and creativity",
+  "challenge": "Draw a self-portrait in two minutes."
+ },
+ {
+  "day": 266,
+  "theme": "Connection",
+  "challenge": "Bring a little snack to share with people you'll see today."
+ },
+ {
+  "day": 267,
+  "theme": "Body",
+  "challenge": "Take a break before you need one."
+ },
+ {
+  "day": 268,
+  "theme": "Calm",
+  "challenge": "Turn your phone to grayscale for a day."
+ },
+ {
+  "day": 269,
+  "theme": "Home and self-care",
+  "challenge": "Put every bit of clean laundry away."
+ },
+ {
+  "day": 270,
+  "theme": "Play and creativity",
+  "challenge": "Visit a museum or gallery, in person or online."
+ },
+ {
+  "day": 271,
+  "theme": "Connection",
+  "challenge": "Ask a friend what they're looking forward to."
+ },
+ {
+  "day": 272,
+  "theme": "Body",
+  "challenge": "Ride a bike, or swing on a swing."
+ },
+ {
+  "day": 273,
+  "theme": "Calm",
+  "challenge": "Keep the first 10 minutes of your day just for you."
+ },
+ {
+  "day": 274,
+  "theme": "Home and self-care",
+  "challenge": "Make yourself a nice lunch and plate it like a café would."
+ },
+ {
+  "day": 275,
+  "theme": "Play and creativity",
+  "challenge": "List the songs that tell the story of your life so far."
+ },
+ {
+  "day": 276,
+  "theme": "Connection",
+  "challenge": "Make a playlist for someone you love."
+ },
+ {
+  "day": 277,
+  "theme": "Body",
+  "challenge": "Stretch your hips for five minutes."
+ },
+ {
+  "day": 278,
+  "theme": "Calm",
+  "challenge": "Notice one thing you're doing well, and say it out loud."
+ },
+ {
+  "day": 279,
+  "theme": "Home and self-care",
+  "challenge": "Give your hairbrush or makeup brushes a wash."
+ },
+ {
+  "day": 280,
+  "theme": "Play and creativity",
+  "challenge": "Play a new board game or app game with someone."
+ },
+ {
+  "day": 281,
+  "theme": "Connection",
+  "challenge": "Recommend a book or show to someone, and tell them why they'd love it."
+ },
+ {
+  "day": 282,
+  "theme": "Body",
+  "challenge": "Walk 2,000 more steps than usual."
+ },
+ {
+  "day": 283,
+  "theme": "Calm",
+  "challenge": "Write down three things you're looking forward to."
+ },
+ {
+  "day": 284,
+  "theme": "Home and self-care",
+  "challenge": "Charge your phone outside the bedroom tonight."
+ },
+ {
+  "day": 285,
+  "theme": "Play and creativity",
+  "challenge": "Write a short story where you're the hero."
+ },
+ {
+  "day": 286,
+  "theme": "Connection",
+  "challenge": "Tell someone you live with one thing they do that you appreciate."
+ },
+ {
+  "day": 287,
+  "theme": "Body",
+  "challenge": "Notice your posture three times today and soften it."
+ },
+ {
+  "day": 288,
+  "theme": "Calm",
+  "challenge": "When you feel stuck, take a short walk to clear your head."
+ },
+ {
+  "day": 289,
+  "theme": "Home and self-care",
+  "challenge": "Make your space smell nice with a candle or an open window."
+ },
+ {
+  "day": 290,
+  "theme": "Play and creativity",
+  "challenge": "Learn about a constellation and look for it tonight."
+ },
+ {
+  "day": 291,
+  "theme": "Connection",
+  "challenge": "Apologize for something small you've been meaning to."
+ },
+ {
+  "day": 292,
+  "theme": "Body",
+  "challenge": "Eat breakfast sitting down, slowly."
+ },
+ {
+  "day": 293,
+  "theme": "Calm",
+  "challenge": "Before sleep, replay the best moment of your day."
+ },
+ {
+  "day": 294,
+  "theme": "Home and self-care",
+  "challenge": "Spend 20 minutes in your favorite spot at home."
+ },
+ {
+  "day": 295,
+  "theme": "Play and creativity",
+  "challenge": "Plan a themed movie night."
+ },
+ {
+  "day": 296,
+  "theme": "Connection",
+  "challenge": "Ask a family member for one of their recipes."
+ },
+ {
+  "day": 297,
+  "theme": "Body",
+  "challenge": "Every hour, look at something far away for 20 seconds to rest your eyes."
+ },
+ {
+  "day": 298,
+  "theme": "Calm",
+  "challenge": "Sit with a cup of tea and do nothing else."
+ },
+ {
+  "day": 299,
+  "theme": "Home and self-care",
+  "challenge": "List five books, films or places to try this year."
+ },
+ {
+  "day": 300,
+  "theme": "Play and creativity",
+  "challenge": "Make up a word and its definition."
+ },
+ {
+  "day": 301,
+  "theme": "Connection",
+  "challenge": "Tell a friend about a time they made you feel better."
+ },
+ {
+  "day": 302,
+  "theme": "Body",
+  "challenge": "Put on lotion slowly, like you're caring for someone you love."
+ },
+ {
+  "day": 303,
+  "theme": "Calm",
+  "challenge": "Let yourself be bored for 10 minutes."
+ },
+ {
+  "day": 304,
+  "theme": "Home and self-care",
+  "challenge": "Treat yourself to something small you've wanted."
+ },
+ {
+  "day": 305,
+  "theme": "Play and creativity",
+  "challenge": "Try some origami."
+ },
+ {
+  "day": 306,
+  "theme": "Connection",
+  "challenge": "Share a meal without screens."
+ },
+ {
+  "day": 307,
+  "theme": "Body",
+  "challenge": "Do 10 squats while the kettle boils."
+ },
+ {
+  "day": 308,
+  "theme": "Calm",
+  "challenge": "When something feels hard, name it and place a hand on your heart."
+ },
+ {
+  "day": 309,
+  "theme": "Home and self-care",
+  "challenge": "Use warm lamps tonight instead of the big light."
+ },
+ {
+  "day": 310,
+  "theme": "Play and creativity",
+  "challenge": "Write down three \"what ifs\" that excite you."
+ },
+ {
+  "day": 311,
+  "theme": "Connection",
+  "challenge": "Hug someone a little longer than usual."
+ },
+ {
+  "day": 312,
+  "theme": "Body",
+  "challenge": "Choose water instead of one other drink."
+ },
+ {
+  "day": 313,
+  "theme": "Calm",
+  "challenge": "Notice how the light changes through the day."
+ },
+ {
+  "day": 314,
+  "theme": "Home and self-care",
+  "challenge": "Make a hot chocolate and savor it."
+ },
+ {
+  "day": 315,
+  "theme": "Play and creativity",
+  "challenge": "Turn a boring task into a game."
+ },
+ {
+  "day": 316,
+  "theme": "Connection",
+  "challenge": "Ask someone what made them smile today."
+ },
+ {
+  "day": 317,
+  "theme": "Body",
+  "challenge": "Lie on the floor for five minutes and let your body be heavy."
+ },
+ {
+  "day": 318,
+  "theme": "Calm",
+  "challenge": "Close your eyes and listen to the room for one minute."
+ },
+ {
+  "day": 319,
+  "theme": "Home and self-care",
+  "challenge": "Watch a film you loved as a kid."
+ },
+ {
+  "day": 320,
+  "theme": "Play and creativity",
+  "challenge": "Cook something from another country."
+ },
+ {
+  "day": 321,
+  "theme": "Connection",
+  "challenge": "Pick up a piece of litter as a gift to your neighbors."
+ },
+ {
+  "day": 322,
+  "theme": "Body",
+  "challenge": "Go outside and look at the sky for one minute."
+ },
+ {
+  "day": 323,
+  "theme": "Calm",
+  "challenge": "Make one decision today without overthinking it."
+ },
+ {
+  "day": 324,
+  "theme": "Home and self-care",
+  "challenge": "Go through your camera roll and favorite the best photos."
+ },
+ {
+  "day": 325,
+  "theme": "Play and creativity",
+  "challenge": "Make your own greeting card for someone."
+ },
+ {
+  "day": 326,
+  "theme": "Connection",
+  "challenge": "Thank a teacher or mentor, past or present."
+ },
+ {
+  "day": 327,
+  "theme": "Body",
+  "challenge": "Take a dance break between tasks."
+ },
+ {
+  "day": 328,
+  "theme": "Calm",
+  "challenge": "Write down a mistake and one thing it taught you."
+ },
+ {
+  "day": 329,
+  "theme": "Home and self-care",
+  "challenge": "Make a playlist of songs from a happy year."
+ },
+ {
+  "day": 330,
+  "theme": "Play and creativity",
+  "challenge": "List things you'd do if you were brave."
+ },
+ {
+  "day": 331,
+  "theme": "Connection",
+  "challenge": "Message someone who'd love to hear from you but wouldn't expect it."
+ },
+ {
+  "day": 332,
+  "theme": "Body",
+  "challenge": "Splash cool water on your face this morning."
+ },
+ {
+  "day": 333,
+  "theme": "Calm",
+  "challenge": "Plan tomorrow tonight, so the morning feels calm."
+ },
+ {
+  "day": 334,
+  "theme": "Home and self-care",
+  "challenge": "Try a new café or bakery."
+ },
+ {
+  "day": 335,
+  "theme": "Play and creativity",
+  "challenge": "Go somewhere in your town you've never been."
+ },
+ {
+  "day": 336,
+  "theme": "Connection",
+  "challenge": "Say \"I love you\" to someone you mean it for."
+ },
+ {
+  "day": 337,
+  "theme": "Body",
+  "challenge": "Cook with a herb or spice you haven't used before."
+ },
+ {
+  "day": 338,
+  "theme": "Calm",
+  "challenge": "People-watch kindly and imagine their stories."
+ },
+ {
+  "day": 339,
+  "theme": "Home and self-care",
+  "challenge": "Empty your bag at the end of the day."
+ },
+ {
+  "day": 340,
+  "theme": "Play and creativity",
+  "challenge": "Follow a guided drawing tutorial."
+ },
+ {
+  "day": 341,
+  "theme": "Connection",
+  "challenge": "Help someone with a small task."
+ },
+ {
+  "day": 342,
+  "theme": "Body",
+  "challenge": "Go for a walk with someone."
+ },
+ {
+  "day": 343,
+  "theme": "Calm",
+  "challenge": "Read for 15 minutes before bed instead of scrolling."
+ },
+ {
+  "day": 344,
+  "theme": "Home and self-care",
+  "challenge": "Browse a library or bookstore with no plan."
+ },
+ {
+  "day": 345,
+  "theme": "Play and creativity",
+  "challenge": "Write a short letter to someone you'll meet in the future."
+ },
+ {
+  "day": 346,
+  "theme": "Connection",
+  "challenge": "Plan a surprise, however tiny, for someone."
+ },
+ {
+  "day": 347,
+  "theme": "Body",
+  "challenge": "Shake out your whole body for 30 seconds."
+ },
+ {
+  "day": 348,
+  "theme": "Calm",
+  "challenge": "Spend a minute looking closely at a plant or tree."
+ },
+ {
+  "day": 349,
+  "theme": "Home and self-care",
+  "challenge": "Change one small thing in your routine, just to feel new."
+ },
+ {
+  "day": 350,
+  "theme": "Play and creativity",
+  "challenge": "Start a happy jar and add one note to it."
+ },
+ {
+  "day": 351,
+  "theme": "Connection",
+  "challenge": "Write a sweet note to someone you'll see tomorrow."
+ },
+ {
+  "day": 352,
+  "theme": "Body",
+  "challenge": "Make your bedroom a little darker and cooler tonight."
+ },
+ {
+  "day": 353,
+  "theme": "Calm",
+  "challenge": "Say one kind affirmation to yourself out loud this morning."
+ },
+ {
+  "day": 354,
+  "theme": "Home and self-care",
+  "challenge": "Have a long, unhurried breakfast."
+ },
+ {
+  "day": 355,
+  "theme": "Play and creativity",
+  "challenge": "Learn one new skill from a short video."
+ },
+ {
+  "day": 356,
+  "theme": "Connection",
+  "challenge": "Tell someone what you've learned from them."
+ },
+ {
+  "day": 357,
+  "theme": "Body",
+  "challenge": "Eat something warm and comforting."
+ },
+ {
+  "day": 358,
+  "theme": "Calm",
+  "challenge": "Notice the quiet moment just after waking, before the thoughts start."
+ },
+ {
+  "day": 359,
+  "theme": "Home and self-care",
+  "challenge": "Put on a song you loved at 15 and sing along."
+ },
+ {
+  "day": 360,
+  "theme": "Play and creativity",
+  "challenge": "Explore your town like a tourist for an hour."
+ },
+ {
+  "day": 361,
+  "theme": "Connection",
+  "challenge": "List five people who shaped you, and thank one of them."
+ },
+ {
+  "day": 362,
+  "theme": "Body",
+  "challenge": "Do your favorite stretch, the one that feels best."
+ },
+ {
+  "day": 363,
+  "theme": "Calm",
+  "challenge": "Take three breaths whenever you feel irritated today."
+ },
+ {
+  "day": 364,
+  "theme": "Home and self-care",
+  "challenge": "Plan a cozy evening and protect it."
+ },
+ {
+  "day": 365,
+  "theme": "Play and creativity",
+  "challenge": "Write a list of everything that went right this year."
+ }
+]
