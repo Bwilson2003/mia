@@ -133,6 +133,13 @@ const VIDEOS = [
   // { from: "Sarah", file: "videos/sarah.mp4" },
 ];
 
+/* Brandon's own video. It plays instead of the daily video the first time the
+   page is opened on a phone, from START_DATE to INTRO_UNTIL. Once it has
+   played to the end, that phone gets the daily videos. Before START_DATE it
+   always plays and is not counted, so it can be tested. */
+const INTRO = "videos/intro.mp4";
+const INTRO_UNTIL = "2026-12-31";
+
 /* The day the rotation starts (video 1 and question 1 show on this date). */
 const START_DATE = "2026-12-25";
 
@@ -174,8 +181,11 @@ add(art, "line", { x1: 40, y1: cy + 1, x2: 260, y2: cy + 1, "stroke-width": 1.8 
 /* Pick today's video and question. Dates use her phone's local day. */
 const now = new Date();
 const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-const [y, m, d] = START_DATE.split("-").map(Number);
-const dayNumber = Math.round((today - new Date(y, m - 1, d)) / 86400000);
+const daysSince = (date) => {
+  const [y, m, d] = date.split("-").map(Number);
+  return Math.round((today - new Date(y, m - 1, d)) / 86400000);
+};
+const dayNumber = daysSince(START_DATE);
 const pick = (list) => list[((dayNumber % list.length) + list.length) % list.length];
 
 document.getElementById("date").textContent =
@@ -194,6 +204,12 @@ load("content/mia-challenges.json", "challenge").then((c) => {
   document.getElementById("challengeBox").hidden = false;
 });
 
+/* Has this phone already played Brandon's video? */
+const SEEN = "mia-intro-seen";
+const introSeen = () => { try { return localStorage.getItem(SEEN) === "yes"; } catch { return false; } };
+const markIntroSeen = () => { try { localStorage.setItem(SEEN, "yes"); } catch {} };
+const showIntro = dayNumber < 0 || (daysSince(INTRO_UNTIL) <= 0 && !introSeen());
+
 /* Scenes: greeting, then video, then question. */
 const scenes = ["s1", "s2", "s3"].map((id) => document.getElementById(id));
 const go = (n) => scenes.forEach((s, i) => s.classList.toggle("on", i === n));
@@ -211,10 +227,10 @@ requestAnimationFrame(() => go(0));
 if (VIDEOS.length === 0) {
   setTimeout(toQuestion, GREETING_SECONDS * 1000);
 } else {
-  const v = pick(VIDEOS);
+  const file = showIntro ? INTRO : pick(VIDEOS).file;
   const video = document.getElementById("video");
   const play = document.getElementById("play");
-  video.src = v.file + "#t=0.1"; // shows the first frame on iPhone before it plays
+  video.src = file + "#t=0.1"; // shows the first frame on iPhone before it plays
 
   /* Tap anywhere on the video to play or pause. The big button shows only while paused. */
   const toggle = () => {
@@ -226,6 +242,7 @@ if (VIDEOS.length === 0) {
   video.addEventListener("play", () => play.classList.add("off"));
   video.addEventListener("pause", () => play.classList.remove("off"));
   video.addEventListener("ended", () => setTimeout(toQuestion, 600));
+  if (showIntro && dayNumber >= 0) video.addEventListener("ended", markIntroSeen);
   video.addEventListener("ended", () => play.classList.add("off"));
   document.getElementById("skip").addEventListener("click", () => { video.pause(); toQuestion(); });
 
